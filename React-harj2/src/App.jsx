@@ -1,5 +1,6 @@
 import Infolista from "./infolista";
 import Linkkilista from "./Linkkilista";
+import Kayttajakortti from "./Kayttajakortti";
 import "./App.css";
 
 function App() {
@@ -17,6 +18,9 @@ function App() {
 
       <h2>Tehtävä 2</h2>
       <Linkkilista lista={linkit} />
+
+      <h2>Tehtävä 3: Kayttajakortti</h2>
+      <Kayttajakortti nimi="Ville" lista={tiedot} />
     </div>
   );
 }
